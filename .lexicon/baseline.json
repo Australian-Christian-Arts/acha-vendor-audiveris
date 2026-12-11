@@ -1,6 +1,6 @@
 {
  "decision": 4171,
- "total": 667,
+ "total": 665,
  "files": {
   ".github/ISSUE_TEMPLATE/bug_report.md": 3,
   "README.md": 6,
@@ -43,7 +43,7 @@
   "docs/_pages/guides/advanced/scanning.md": 9,
   "docs/_pages/guides/advanced/training.md": 2,
   "docs/_pages/guides/main/README.md": 1,
-  "docs/_pages/guides/main/book_parameters.md": 5,
+  "docs/_pages/guides/main/book_parameters.md": 4,
   "docs/_pages/guides/main/book_portions/README.md": 1,
   "docs/_pages/guides/main/book_portions/sheet_selection.md": 2,
   "docs/_pages/guides/main/book_portions/sheet_validity.md": 6,
@@ -126,7 +126,7 @@
   "docs/_pages/reference/updates.md": 16,
   "docs/_pages/tutorials/install/README.md": 2,
   "docs/_pages/tutorials/install/binaries.md": 7,
-  "docs/_pages/tutorials/install/sources.md": 4,
+  "docs/_pages/tutorials/install/sources.md": 3,
   "docs/_pages/tutorials/main_concepts/README.md": 1,
   "docs/_pages/tutorials/main_concepts/book_score.md": 5,
   "docs/_pages/tutorials/main_concepts/glyph_inter.md": 4,
