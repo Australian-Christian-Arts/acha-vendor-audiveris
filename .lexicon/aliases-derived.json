@@ -1,0 +1,13 @@
+{
+ "decision": 4171,
+ "rule": "Names that live traffic, stored data or deployed bindings depend on keep their spelling. They are DERIVED aliases of the term shown, never renamed. A rename needs its own migration.",
+ "aliases": [
+  {
+   "name": "workflow",
+   "kind": "D1/SQL table",
+   "lexicon_term": "SYS-TEMPORAL-WORKFLOW",
+   "status": "DERIVED",
+   "note": "Live name; never renamed. First seen in .github/workflows/flatpak.yml."
+  }
+ ]
+}
